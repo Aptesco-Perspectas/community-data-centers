@@ -1,0 +1,23 @@
+# Community Data Centers
+
+Aptesco Perspectas LLC publishes patterns it believes should exist in the open. These are two companion documents about the relationship between data centers and the communities that host them.
+
+## The documents
+
+**[Good Neighbor Agreement Template](good-neighbor-agreement-template.md)** — a template agreement between a data center operator and the community that hosts it, built on the community seat and the discontinuance remedy.
+*Status: TEMPLATE (v2, December 2026) — published for adaptation. It is not an adopted agreement, and it is not legal advice.*
+
+**[Community Co-op Data Center Outline](community-coop-data-center-outline.md)** — an outline and business case for a data center owned by its community as a co-operative, covering ownership forms, the consent dividend, scale, and risks.
+*Status: OUTLINE and business case — published for evaluation and adaptation. It is not an offering, and it is not a solicitation.*
+
+## How they pair
+
+The agreement governs behaviour between an operator and a community. The co-op gives the community an ownership stake. Each works without the other.
+
+## License
+
+These documents are published under the Creative Commons Attribution 4.0 International license (CC BY 4.0) — see [LICENSE](LICENSE). You are free to use and adapt them, with attribution to Aptesco Perspectas LLC and a link to https://aptesco.com.
+
+---
+
+Aptesco Perspectas LLC — https://aptesco.com
