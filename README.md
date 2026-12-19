@@ -2,6 +2,8 @@
 
 Aptesco Perspectas LLC publishes patterns it believes should exist in the open. These are two companion documents about the relationship between data centers and the communities that host them.
 
+**Short on time?** Start with the [Plain-Language Summary](plain-language-summary.md) — what each document is, what each part is for, and why it is there, in plain words. Each document also ends with a Sources section connecting its facts to the published record.
+
 ## The documents
 
 **[Good Neighbor Agreement Template](good-neighbor-agreement-template.md)** — a template agreement between a data center operator and the community that hosts it, built on the community seat and the discontinuance remedy.
