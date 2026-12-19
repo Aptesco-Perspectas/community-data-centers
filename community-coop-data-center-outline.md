@@ -4,6 +4,40 @@
 
 ---
 
+## Contents
+
+- [Executive summary](#executive-summary)
+- [The concept and the forms](#the-concept-and-the-forms)
+  - [The nearest relatives, stated plainly](#the-nearest-relatives-stated-plainly)
+- [The consent dividend](#the-consent-dividend)
+- [How this pairs with a Good Neighbor Agreement](#how-this-pairs-with-a-good-neighbor-agreement)
+- [Scale realism: what size can a community actually own?](#scale-realism-what-size-can-a-community-actually-own)
+  - [The floor: where the economics stop working](#the-floor-where-the-economics-stop-working)
+  - [The smallest viable first facility](#the-smallest-viable-first-facility)
+- [The business case](#the-business-case)
+  - [What it costs, in structure](#what-it-costs-in-structure)
+  - [The capital stack](#the-capital-stack)
+  - [Revenue lines, in order of reliability](#revenue-lines-in-order-of-reliability)
+  - [The power question](#the-power-question)
+  - [Staffing and operations: the hardest ongoing cost](#staffing-and-operations-the-hardest-ongoing-cost)
+  - [Phasing: start with the anchors, grow into demand](#phasing-start-with-the-anchors-grow-into-demand)
+- [Risks and failure modes](#risks-and-failure-modes)
+  - [Technology obsolescence on a 15–20 year asset](#technology-obsolescence-on-a-1520-year-asset)
+  - [Anchor-tenant concentration](#anchor-tenant-concentration)
+  - [Governance capture and volunteer burnout](#governance-capture-and-volunteer-burnout)
+  - [Free-riding and fights over use](#free-riding-and-fights-over-use)
+  - [Capital shortfall mid-build](#capital-shortfall-mid-build)
+  - [Competing against hyperscaler prices](#competing-against-hyperscaler-prices)
+  - [The end-of-life question, applied to ourselves](#the-end-of-life-question-applied-to-ourselves)
+  - [The honest summary of the risks](#the-honest-summary-of-the-risks)
+- [What only locals can decide](#what-only-locals-can-decide)
+  - [The decision list](#the-decision-list)
+  - [First five steps: the first 90 days](#first-five-steps-the-first-90-days)
+- [Where this outline runs out](#where-this-outline-runs-out)
+- [Sources](#sources)
+
+---
+
 ## Executive summary
 
 The binding constraint on new data centers in 2026 is not capital, land, or demand — it is permission from the neighbors. Between January 2024 and May 2026, at least 46 proposed AI data center projects, representing more than $170 billion in announced investment, were blocked, withdrawn, or stalled after community opposition, and states have begun requiring community agreements before permits. (Sources: Fast Company, September 28, 2026; Texas SB 6, 2025; Massachusetts Executive Order No. 658, 2026; full citations under Sources at the end of this outline.) The usual answer is a negotiated agreement with an outside operator. This outline explores the other answer: the community owns the facility, so the stake and the say are structural rather than negotiated.
