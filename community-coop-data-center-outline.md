@@ -21,10 +21,12 @@
   - [The power question](#the-power-question)
   - [Staffing and operations: the hardest ongoing cost](#staffing-and-operations-the-hardest-ongoing-cost)
   - [Phasing: start with the anchors, grow into demand](#phasing-start-with-the-anchors-grow-into-demand)
+  - [The unit-economics worksheet: two sizes, basis before numbers](#the-unit-economics-worksheet-two-sizes-basis-before-numbers)
 - [Risks and failure modes](#risks-and-failure-modes)
   - [Technology obsolescence on a 15–20 year asset](#technology-obsolescence-on-a-1520-year-asset)
   - [Anchor-tenant concentration](#anchor-tenant-concentration)
   - [Governance capture and volunteer burnout](#governance-capture-and-volunteer-burnout)
+  - [Cybersecurity and compliance exposure](#cybersecurity-and-compliance-exposure)
   - [Free-riding and fights over use](#free-riding-and-fights-over-use)
   - [Capital shortfall mid-build](#capital-shortfall-mid-build)
   - [Competing against hyperscaler prices](#competing-against-hyperscaler-prices)
@@ -87,7 +89,7 @@ Ownership changes that structure in three specific ways.
 
 **First, it can convert opponents into sponsors.** Much data-center opposition is not opposition to computing; it is opposition to imposition — a permanent industrial neighbor, chosen by outsiders, whose benefits flow elsewhere while the noise, water use, and power demand stay. That objection has no answer inside a negotiation, because it is true. Inside an ownership structure it loses its object: the people who would otherwise testify against the project are the people who set its operating limits and receive its surplus. Consent stops being something extracted at a hearing and becomes something expressed in a member vote, before construction, by the people who will live with the result.
 
-**Second, it removes the negotiation burden.** Under the agreement model, every protection a community wants must be imagined in advance, drafted, defended against softening, and monitored against an operator with better information — the Texas water board's 2025 survey of data centers drew a 17% response rate, which is what monitoring-by-self-report is worth. Under ownership, the monitor and the monitored answer to the same owners. The community does not need a contractual right to inspect its own facility, a negotiated seat on a spending body, or a clause forcing disclosure from itself. The whole apparatus of counterparty protection — the apparatus the audit shows being bargained away term by term — is unnecessary, because there is no counterparty. The community is on both sides of the table because it owns the table.
+**Second, it removes the negotiation burden.** Under the agreement model, every protection a community wants must be imagined in advance, drafted, defended against softening, and monitored against an operator with better information — the Texas water board's 2025 survey of data centers drew a 17% response rate, which is what monitoring-by-self-report is worth. (Source: Texas Water Development Board, 2025 annual water use survey; see Sources.) Under ownership, the monitor and the monitored answer to the same owners. The community does not need a contractual right to inspect its own facility, a negotiated seat on a spending body, or a clause forcing disclosure from itself. The whole apparatus of counterparty protection — the apparatus the audit shows being bargained away term by term — is unnecessary, because there is no counterparty. The community is on both sides of the table because it owns the table.
 
 **Third, it keeps the surplus local by default rather than by negotiation.** Under the agreement model, the community's share is a side payment: the deal most often held up as the model, Lancaster's, put $20 million into two community funds, and that was considered exceptional. A larger headline package was announced in Swatara Township the same year ($120.3 million), but most of it was infrastructure spending and joint public-safety facilities rather than community-controlled funds — which is the point: even at the top of the range, what the community actually controls is a negotiated slice, decided in a negotiation it did not chair. (Sources: City of Lancaster, community benefits agreement summary, November 2025; GovTech, "Data Centers Could Bring Pennsylvania Township $120M," October 2026.) Under ownership, the community's share is the operating surplus itself — whatever margin the facility earns after costs, year after year, plus local employment and procurement, allocated by the owners' own decision. This outline does not put a number on that surplus, because no honest one exists in advance; it depends on scale, tenants, and power costs. The structural point stands without a number: in the agreement model the local share is a cost the operator minimizes; in the ownership model it is the residual the owners maximize.
 
@@ -157,6 +159,8 @@ Operationally, it does not stand alone. The night shift belongs to an organizati
 
 What it is for, beyond its own revenue: it is the proof. A small facility that runs for five years — bills paid, audits clean, reserve funded, one anchor renewal survived — is the evidence base for every later decision about expansion, and the asset a lender prices when phase two is proposed. A community that cannot make the floor case work on paper, with named anchors and a named operations partner, does not have a smaller version of the project waiting underneath it. It has the answer to its question, obtained cheaply.
 
+The unit-economics worksheet at the end of the business case section turns that floor case into a checklist: the rows a group must price for the 500 kW retrofit and for a 2 MW purpose-built facility, and the basis each price must carry, before either size can be judged.
+
 ## The business case
 
 ### What it costs, in structure
@@ -209,6 +213,8 @@ The honest options, in ascending order of local control:
 
 Two disciplines matter more than the model chosen. First, **succession and cross-training are budget lines, not hopes**: at this scale the departure of one person who understood the generator controls is an operational risk event, and the plan should price redundancy in knowledge the way it prices redundancy in power. Second, **the refresh and repair reserve is not optional**: a sinking fund, funded from rates from the first year, for batteries (roughly 3–5 year life for common UPS battery strings, basis: general industry practice), cooling plant overhauls, and the computing-hardware refresh if the co-op sells computing. Facilities that defer the reserve look profitable until the year everything comes due at once.
 
+**Security operations belong in the same arithmetic.** Whoever runs the facility also runs its building-management and access-control systems, and someone — staff, the contract operator, or a bought service — must own patching those systems, reviewing access logs, and answering anchor tenants' security and audit questions. Price that as a standing operations line under whichever model is chosen, not as an afterthought; see "Cybersecurity and compliance exposure" in the risks section.
+
 ### Phasing: start with the anchors, grow into demand
 
 The pattern that fits both the capital stack and the risk profile:
@@ -218,6 +224,48 @@ The pattern that fits both the capital stack and the risk profile:
 - **Phase 2 — expand on evidence.** Add fit-out and, if the first phase's operations support it, computing services — funded from a mix of retained earnings, new member shares, and debt sized against the now-operating track record, which borrows better than projections do.
 
 The discipline running through all three phases: **never build speculative capacity on debt.** Hyperscalers can absorb a hall that fills slowly; a community co-op's first empty hall is also its last loan. The co-op's advantage is that its demand is knowable in advance — the anchors are neighbors, not forecasts — and the business case only works if it refuses to give that advantage away.
+
+### The unit-economics worksheet: two sizes, basis before numbers
+
+This outline deliberately publishes no worked example with figures in it. A table of numbers is the part of a document like this most likely to be photocopied without its assumptions, and every input below moves with place and year. What it publishes instead is the worksheet: the rows a founding group must fill in, the two sizes worth filling them in for, and the basis each number must carry before it is written down. A group that completes this worksheet from local sources has done the pricing work this outline cannot do for it (see "It cannot price your project," under "Where this outline runs out"). A group that cannot source a row has found a gap in its plan — which is the worksheet working as intended.
+
+The two columns are a **500 kW retrofit of an existing building** — the floor case of the scale section, most plausible as a retrofitted municipal or utility building — and a **2 MW purpose-built facility**, the middle of the plausible community range. Fill in either column only from the basis named in the right-hand column; where this outline already states a range, the range is a starting point for a local quote, not a substitute for one.
+
+| Row | 500 kW retrofit | 2 MW purpose-built | Basis required before a number is written |
+|---|---|---|---|
+| **Capital** | | | |
+| Construction or retrofit cost per kW | | | Local contractor pricing for the size class; published per-megawatt ranges are large-scale figures and understate small facilities |
+| Interconnection and utility upgrades | | | The utility's interconnection study or written quote |
+| Contingency | | | A stated percentage, set against the unknowns of the specific building or site |
+| Soft costs (design, permitting, legal) | | | Local professional quotes |
+| **Financing** | | | |
+| Member equity share | | | The local campaign's tested expectation, not a hope |
+| Debt rate and term | | | A lender's term sheet |
+| Debt-service coverage required | | | The lender's written requirement |
+| Tax-advantaged finance assumed | | | Eligibility confirmed with a tax advisor (see the capital stack) |
+| **Operating (annual)** | | | |
+| Electricity — energy and demand charges separately | | | The utility's actual tariff schedule for the service class |
+| PUE assumed | | | The design basis for each column; small facilities run higher (see the floor discussion) |
+| Staffing — model and loaded cost per position | | | The chosen operations model (contract, shared, or own staff) priced locally |
+| Maintenance contracts | | | Vendor quotes for the plant actually specified |
+| Insurance | | | A broker's quote for the facility and its tenants |
+| Audit and compliance lines | | | Priced with counsel and providers (see "Cybersecurity and compliance exposure") |
+| Property tax treatment | | | The local assessor's treatment, confirmed with counsel |
+| Decommissioning reserve contribution | | | The reserve policy the group adopts at founding |
+| **Revenue (annual)** | | | |
+| Anchor tenants — rate and term | | | Signed anchor commitments; unsigned interest is not revenue |
+| Colocation rate basis | | | A survey of the nearest competing facilities' actual rates |
+| Occupancy ramp by year | | | A stated assumption tied to signed and pipeline tenants |
+| Churn and renewal assumption | | | A stated assumption, stress-tested in the sensitivity rows |
+| Demand-response revenue | | | The local program's sheet, or excluded |
+| **Result lines** | | | |
+| Annual surplus or deficit at stated occupancy | | | Computed only from the sourced rows above |
+| Break-even occupancy | | | Computed only from the sourced rows above |
+| **Sensitivity** | | | |
+| Occupancy ramp slower than planned | | | The result lines recomputed on the slower ramp |
+| Power price movement | | | The operating lines recomputed at the moved tariff |
+
+Common to both columns, and to be stated before either is filled in: the inflation and escalation treatment; the analysis horizon; whether figures are discounted, and at what rate if so; and what is deliberately excluded — the computing hardware itself, if the co-op sells space rather than computing, is the exclusion most likely to be smuggled back in.
 
 ---
 
@@ -254,6 +302,16 @@ The case for a community co-op data center rests on one true fact, documented in
 **How fatal.** Rarely fatal quickly; frequently fatal slowly. This is the risk that converts every other risk on this list from manageable to fatal, because it degrades the institution that is supposed to manage them. A burned-out board does not refinance in time, does not enforce the anchor lease, does not fund the decommissioning reserve.
 
 **What mitigates.** Structure, adopted at founding when it costs nothing: term limits and staggered board terms; a professional manager who reports to the board but is hired — and fireable — on competence, so operations do not depend on volunteer stamina; published financials and open books as a bylaw, not a courtesy; conflict-of-interest rules with actual recusal, written before anyone has a conflict; and an annual independent audit presented to the membership in plain language. Paying a modest stipend for board service widens the pool beyond the retired and the interested. What does not mitigate it: trust. The founding generation's integrity is not a governance system, and it does not transfer to their successors.
+
+### Cybersecurity and compliance exposure
+
+**The problem.** This outline's boundary is that the co-op sells space, power, and uptime — not computing. That boundary decides a great deal, but it does not decide whose problem a security incident is. The facility's own systems are networked whether the co-op thinks of itself as a technology company or not: building-management and cooling controls, access-control and badge systems, metering, and the interconnection points where tenant networks meet facility infrastructure. A compromise of the cooling controls is an outage; a compromise of the access system is a physical breach; either is the co-op's incident even though no tenant data was anywhere near it. From the other direction, the anchor tenants this business case depends on — the hospital, the county, the school district, the regional bank — operate under regulatory duties of their own, and they will push those duties onto the facility contractually: audit rights, access logging, incident-notification timelines, personnel screening for anyone with physical access. Those duties arrive under whatever regime governs the tenant — health-data, financial-services, and criminal-justice-information regimes are examples of the kinds involved, named as examples only; this outline does not state that the facility meets, or must meet, any of them. What it states is that a founding group should expect the contracts to ask, and should price the answers before signing.
+
+**How likely.** The facility-side exposure exists from the day the building systems are commissioned; it is not a growth-stage problem. Tenant-side requirements arrive with the first anchor negotiation, because the anchors' own auditors will ask the questions even if the tenants would rather not.
+
+**How fatal.** Rarely fatal as a single event; corrosive as a standing gap. The realistic failure is not a dramatic breach but a quiet one: the anchor whose contract required incident notification within a set number of hours learns of an incident from someone else, or the audit the co-op priced as a founding one-off turns out to be an annual cost nobody budgeted, renewed against a facility whose rates never included it.
+
+**What mitigates.** Decide at founding who owns incident response — who is called at 3 a.m., who may shut down which systems, who notifies tenants and regulators, and who pays — and write it into the operations contract and the tenant contracts while everyone is still friendly. Carry cyber insurance and the recurring audit and assessment costs as named operating lines from the first budget, not as surprises. In a hybrid form, put the operational duties — patching, monitoring, log retention — with the professional operator who has the staff for them, and keep the ownership duties — choosing the operator, reading its reports, holding the insurance — with the community entity as owner; the split should be written down, because in an incident each side will otherwise assume the other was responsible. What does not mitigate it: the boundary sentence. "We sell space, not computing" is a business-model statement, not a security posture, and no tenant's auditor is obliged to accept it as one.
 
 ### Free-riding and fights over use
 
@@ -373,7 +431,7 @@ The record-based claims in this outline are drawn from the sources below, compil
 - **[City of Lancaster, Pennsylvania, "Data Center Community Benefits Agreement" summary](https://www.cityoflancasterpa.gov/data-center/community-benefits-agreement/)** (November 2025) — the Lancaster–Chirisa agreement, including the $20 million in two community funds.
 - **[GovTech, "Data Centers Could Bring Pennsylvania Township $120M"](https://www.govtech.com/artificial-intelligence/data-centers-could-bring-pennsylvania-township-120m)** (October 2026) — the Swatara Township agreement with Corscale, $120.3 million, mostly infrastructure and joint public-safety facilities.
 - **[Northern Plains Resource Council, "The Story of the Good Neighbor Agreement"](https://northernplains.org/good-neighbor-agreement/)** (25th anniversary history, May 2025) — the Stillwater Mine agreement in Montana: the pattern's origin, its four properties, and its survival through four changes of mine ownership.
-- **Texas state water board, 2025 survey of data centers** — the 17% response rate cited in the consent-dividend section. Reported in the evidence brief; the brief does not name an underlying publication for it.
+- **[Texas Water Development Board, 2025 annual water use survey](https://www.kedt.org/texas-news/2026-06-26/texas-asked-data-centers-to-report-their-water-use-most-of-them-didnt-respond)** — the 17% response rate cited in the consent-dividend section, as reported from the Board's testimony at the June 23, 2026 hearing of the Texas House Committee on Natural Resources (KUT News, June 26, 2026).
 - **[Texas SB 6](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00006F.HTM)** (signed June 20, 2025), and its implementing rule, **16 TAC §25.194** (effective October 8, 2026) — conditions on new large loads of 75 MW or more, including security and curtailment in grid emergencies.
 - **[Massachusetts Executive Order No. 658](https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment)** (September 8, 2026), and the Mass.gov announcement — the requirement of a state-reviewed community benefits agreement for data centers above 25 MW.
 
