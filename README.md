@@ -16,6 +16,10 @@ Aptesco Perspectas LLC publishes patterns it believes should exist in the open. 
 
 The agreement governs behaviour between an operator and a community. The co-op gives the community an ownership stake. Each works without the other.
 
+## The proof companion
+
+The Good Neighbor Agreement template ships with a machine-checked companion: a Lean 4 model of its enforcement logic in [`lean-companion/`](lean-companion/README.md), with a scope statement saying what the proof does and does not certify and an ambiguity ledger recording every judgment the model does not check. The prose remains operative; where model and prose disagree, the disagreement is a finding to reconcile.
+
 ## License
 
 These documents are published under the Creative Commons Attribution 4.0 International license (CC BY 4.0) — see [LICENSE](LICENSE). You are free to use and adapt them, with attribution to Aptesco Perspectas LLC and a link to https://aptesco.com.
