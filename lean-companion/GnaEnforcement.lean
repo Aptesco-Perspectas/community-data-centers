@@ -5,8 +5,11 @@ A Lean 4 model (core Lean only, no Mathlib) of the enforcement logic of the
 Aptesco Perspectas *Good Neighbor Agreement* template for data center
 facilities (published in the `community-data-centers` repository), plus the
 closest prior-art template scored against the same features: the NAACP's
-*Community Benefits Agreement Template for Data Centers* (2026), as scored in
-the landscape research report of 2026-12-18/19.
+*Community Benefits Agreement Template for Data Centers* (2026). The NAACP
+scores used in this file are stated inline, feature by feature, at the
+`naacpTemplate` instance below and in ledger entries L8–L9; they are this
+file's own assessment of that published template, not a citation of any
+external scoring document.
 
 The definitions are the reviewable artifact. The template's prose remains
 operative: where the prose and this model disagree, the disagreement is a
@@ -113,8 +116,9 @@ does not represent (L27).
   neither cures a breach nor discontinues operations, so it does not change
   the ladder phase and is not modelled. The Arbiter's only modelled action
   is the discontinuance decision of §10.5(b) reached via §13.4/§13.5.
-- L8 (NAACP enforceable-limits simplification): the landscape report scores
-  the NAACP template's enforceable limits "PARTIAL-YES" — the enforceable
+- L8 (NAACP enforceable-limits simplification): against the six-feature
+  comparison this file encodes, the NAACP template's enforceable limits
+  score "PARTIAL-YES" — the enforceable
   machinery (binding limits, escalating penalties, clawbacks, independent
   audits) is present, but many Article 4 limit *values* are deferred to
   tables completed after a due-diligence phase. This model's predicate asks
@@ -380,8 +384,8 @@ def gnaTemplate : Agreement where
   successorBinding := true
   independentMonitoring := true
 
-/-- The NAACP CBA Template for Data Centers (2026), as scored in the
-landscape report of 2026-12-18/19: seat YES, successor binding YES,
+/-- The NAACP CBA Template for Data Centers (2026), scored here against
+the same six features: seat YES, successor binding YES,
 enforceable limits PARTIAL-YES (modelled `true`, see L8), discontinuance
 NO (§5.4 is one line, no operative clause), decommissioning security NO,
 independent monitoring NO under this model's predicate (see L9). -/
