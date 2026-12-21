@@ -2,7 +2,7 @@
 
 Aptesco Perspectas LLC publishes patterns it believes should exist in the open. These are two companion documents about the relationship between data centers and the communities that host them.
 
-**Short on time?** Start with the [Plain-Language Summary](plain-language-summary.md) — what each document is, what each part is for, and why it is there, in plain words. Each document also ends with a Sources section connecting its facts to the published record.
+**Short on time?** Start with the [Plain-Language Summary](plain-language-summary.md) · [PDF](plain-language-summary.pdf) — what each document is, what each part is for, and why it is there, in plain words. Each document also ends with a Sources section connecting its facts to the published record.
 
 ## The documents
 
