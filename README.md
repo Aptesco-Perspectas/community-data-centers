@@ -6,10 +6,10 @@ Aptesco Perspectas LLC publishes patterns it believes should exist in the open. 
 
 ## The documents
 
-**[Good Neighbor Agreement Template](good-neighbor-agreement-template.md)** — a template agreement between a data center operator and the community that hosts it, built on the community seat and the discontinuance remedy.
+**[Good Neighbor Agreement Template](good-neighbor-agreement-template.md)** · [PDF](good-neighbor-agreement-template.pdf) — a template agreement between a data center operator and the community that hosts it, built on the community seat and the discontinuance remedy.
 *Status: TEMPLATE (v2, December 2026) — published for adaptation. It is not an adopted agreement, and it is not legal advice.*
 
-**[Community Co-op Data Center Outline](community-coop-data-center-outline.md)** — an outline and business case for a data center owned by its community as a co-operative, covering ownership forms, the consent dividend, scale, and risks.
+**[Community Co-op Data Center Outline](community-coop-data-center-outline.md)** · [PDF](community-coop-data-center-outline.pdf) — an outline and business case for a data center owned by its community as a co-operative, covering ownership forms, the consent dividend, scale, and risks.
 *Status: OUTLINE and business case — published for evaluation and adaptation. It is not an offering, and it is not a solicitation.*
 
 ## How they pair
